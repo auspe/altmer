@@ -8,6 +8,12 @@ body {
   color: #1e293b;
 }
 
+header {
+    border-bottom: 1px solid #cbd5e1;
+    padding-bottom: 12px;
+    margin-bottom: 24px;
+}
+
 nav ul {
   list-style: none;
   padding: 0;
