@@ -1,3 +1,27 @@
+:root {
+  --bg: #f8fafc;
+  --text: #1e293b;
+  --heading: #0f172a;
+  --border: #cbd5e1;
+  --code-bg: #e2e8f0;
+  --pre-bg: #0f172a;
+  --pre-text: #f8fafc;
+  --link: #2563eb;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0f172a;
+    --text: #e2e8f0;
+    --heading: #f8fafc;
+    --border: #334155;
+    --code-bg: #1e293b;
+    --pre-bg: #020617;
+    --pre-text: #f8fafc;
+    --link: #60a5fa;
+  }
+}
+
 html {
   scrollbar-gutter: stable;
 }
@@ -8,21 +32,25 @@ body {
   max-width: 720px;
   margin: 0 auto;
   padding: 24px 16px;
-  background: #f8fafc;
-  color: #1e293b;
+  background: var(--bg);
+  color: var(--text);
+}
+
+a {
+  color: var(--link);
 }
 
 header {
-    border-bottom: 1px solid #cbd5e1;
-    padding-bottom: 12px;
-    margin-bottom: 24px;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 12px;
+  margin-bottom: 24px;
 }
 
 header > h1,
 header > a {
   font-size: 1.5rem;
   font-weight: 700;
-  color: #0f172a;
+  color: var(--heading);
   text-decoration: none;
   margin: 0;
   display: inline-block;
@@ -36,14 +64,14 @@ nav ul {
 }
 
 code {
-  background: #e2e8f0;
+  background: var(--code-bg);
   padding: 2px 6px;
   border-radius: 4px;
 }
 
 pre {
-  background: #0f172a;
-  color: #f8fafc;
+  background: var(--pre-bg);
+  color: var(--pre-text);
   padding: 16px;
   border-radius: 8px;
   overflow-x: auto;
